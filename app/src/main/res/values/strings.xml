@@ -1,0 +1,15 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="app_name">Amori</string>
+    <string name="widget_note_placeholder">No note set</string>
+    <string name="change_note">Change note</string>
+
+    <!-- Add or update this line -->
+    <string name="note_widget_name">Note Widget</string>
+    <string name="list_widget_name">List Widget</string>
+    <string name="list_widget_default_title">My List</string>
+    <string name="add_item_content_description">Add new list item</string>
+    <string name="list_widget_empty_text">No items yet</string>
+    <string name="list_widget_content_description" />
+    <string name="mood_widget_description" />
+</resources>

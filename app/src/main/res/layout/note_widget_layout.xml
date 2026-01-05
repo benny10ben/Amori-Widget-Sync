@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_background"
+    android:padding="14dp">
+
+    <TextView
+        android:id="@+id/widgetNoteText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:text="@string/widget_note_placeholder"
+        android:textColor="@color/widget_text_color"
+        android:textSize="18sp"
+        android:ellipsize="end"
+        android:maxLines="4" />
+
+    <TextView
+        android:id="@+id/widgetNoteNameText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/widgetNoteText"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:textColor="@color/widget_text_color"
+        android:textSize="14sp"
+        android:ellipsize="end"
+        android:maxLines="2" />
+
+    <ImageButton
+        android:id="@+id/btnChangeNote"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:background="?android:selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_add"
+        android:contentDescription="@string/change_note"
+        android:scaleType="centerInside" />
+</RelativeLayout>

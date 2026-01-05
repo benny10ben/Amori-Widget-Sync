@@ -1,0 +1,47 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Image background -->
+    <ImageView
+        android:id="@+id/widgetImageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <!-- Pill-shaped overlay for text -->
+    <LinearLayout
+        android:id="@+id/textOverlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="12dp"
+        android:padding="12dp"
+        android:background="@drawable/text_fade_bg"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/widgetImageMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:text="" />
+
+    </LinearLayout>
+
+    <!-- Change image button -->
+    <ImageButton
+        android:id="@+id/btnChangeImage"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginEnd="8dp"
+        android:layout_marginTop="8dp"
+        android:background="?android:selectableItemBackgroundBorderless"
+        android:contentDescription="Change Image"
+        android:src="@drawable/ic_add" />
+</RelativeLayout>

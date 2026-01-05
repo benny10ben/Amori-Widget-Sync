@@ -1,0 +1,33 @@
+# Android / Gradle Build Files
+.gradle/
+build/
+app/build/
+functions/build/
+release/
+*/build/
+*.apk
+*.aab
+
+# User-Specific / Local Config (NEVER UPLOAD)
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Secrets / Keys (CRITICAL)
+google-services.json
+key.properties
+*.jks
+*.keystore
+functions/*.json
+
+# Node.js (for Firebase Functions)
+node_modules/
+functions/node_modules/
+npm-debug.log
+
+# C++ / Native (if used)
+.cxx/
+.externalNativeBuild/
+
+.kotlin/
